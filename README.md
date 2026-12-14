@@ -1,186 +1,172 @@
-<div align="center">
+<p align="center">
+  <img src="https://s.gravatar.com/avatar/f4d979271ae042b54e5f717a803abcf3?s=200" width="140" alt="Nutchaitat Tantanasuwan"/>
+</p>
 
-<img src="https://s.gravatar.com/avatar/f4d979271ae042b54e5f717a803abcf3?s=200" width="120" alt="Nutchaitat Tantanasuwan Avatar">
+<h1 align="center">B2NKUU 👋</h1>
+<h3 align="center">แบงคุ · Nutchaitat Tantanasuwan</h3>
 
-# B2NKUU <sub><sup>แบงคุ</sup></sub>
+<p align="center">
+  <strong>Software Developer at AutoX Co., Ltd.</strong><br/>
+  📍 Bangkok, Bangkok City, Thailand · 🎂 April 10, 1990
+</p>
 
-### Nutchaitat Tantanasuwan
+<p align="center">
+  <a href="https://github.com/b2nkuu"><img src="https://img.shields.io/badge/GitHub-b2nkuu-666699?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="mailto:ban.kuu@yahoo.com"><img src="https://img.shields.io/badge/Email-ban.kuu@yahoo.com-643b9f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/b2nkuu"><img src="https://img.shields.io/badge/LinkedIn-b2nkuu-0072b1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=500&lines=Software+Developer+%40+AutoX;Flutter+%26%26+Golang+Specialist;Full-Stack+Architect+%26+IoT+Builder;Crafting+Scalable+Systems)](https://git.io/typing-svg)
-
-📍 Bangkok, Bangkok City, Thailand
-
-[![GitHub](https://img.shields.io/badge/Github-666699?style=for-the-badge&logo=github&logoColor=white)](https://github.com/b2nkuu)
-[![Email](https://img.shields.io/badge/Email-643b9f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ban.kuu@yahoo.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/b2nkuu)
-
-</div>
-
----
-
-## 🧬 About
-
-> Passionate Software Developer with over a decade of experience crafting innovative solutions across mobile, backend, and full-stack development. Currently specializing in **Flutter** and **Golang** ecosystems, with a proven track record of leading R&D initiatives and building scalable systems.
-
----
-
-## 🎯 Current Focus
-
-| 🏢 Organization | 💼 Role | 📅 Period |
-|:---|:---|:---|
-| **AutoX Co., Ltd.** | Software Developer | `2026 ~ now` |
-| **Siamese Codes** | Full-Cycle Developer | `2026 ~ now` |
-| **[P'nB Solutions Co., Ltd.](https://pnb.solutions)** | Co-Founder | `2025 ~ now` |
-
-<sub>🛠️ **P'nB Stack:** `Golang` · `Flutter` · `Claude Agent SDK`</sub>
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Full%20Stack-111827?style=for-the-badge" alt="Full Stack"/>
+  <img src="https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Blockchain"/>
+</p>
 
 ---
 
-## 🛠️ Tech Arsenal
+> 💡 **Crafting code across dimensions.** Passionate Software Developer with over a decade of experience crafting innovative solutions across mobile, backend, and full-stack development. Currently specializing in Flutter and Golang ecosystems, with a proven track record of leading R&D initiatives and building scalable systems.
+
+---
+
+## 🛠️ Tech Constellation
 
 ### 🐹 Golang Ecosystem
-- **[Gofiber](https://github.com/gofiber/fiber)** — Express-inspired web framework
-- **[Echo](https://github.com/labstack/echo)** — High-performance, minimalist Go web framework
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
+[![Gofiber](https://img.shields.io/badge/Gofiber-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/gofiber/fiber)
+[![Echo](https://img.shields.io/badge/Echo-000000?style=flat-square)](https://github.com/labstack/echo)
 
-### 🎯 Dart Ecosystem
-- **[Flutter](https://github.com/flutter)** — Cross-platform UI toolkit
-- **[Auto Route](https://github.com/Milad-Akarie/auto_route_library)** — Declarative routing solution
-- **[Riverpod](https://github.com/rrousselgit/riverpod)** — Reactive state management
-- **[Freezed](https://github.com/rrousselGit/freezed)** — Immutable class code generator
+### 🎯 Dart & Flutter Universe
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](https://dart.dev)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](https://github.com/flutter)
+[![Auto Route](https://img.shields.io/badge/Auto_Route-02569B?style=flat-square)](https://github.com/Milad-Akarie/auto_route_library)
+[![Riverpod](https://img.shields.io/badge/Riverpod-0175C2?style=flat-square)](https://github.com/rrousselgit/riverpod)
+[![Freezed](https://img.shields.io/badge/Freezed-0175C2?style=flat-square)](https://github.com/rrousselGit/freezed)
 
-### 🌐 Platforms & Tooling
-- **[Google Firebase](https://github.com/firebase)**
-- **[gRPC](https://github.com/grpc/grpc)**
-- **[ReactiveX](https://github.com/ReactiveX)**
-- **[Next.js](https://github.com/vercel/next.js)**
-- **[Supabase](https://github.com/supabase/supabase)**
+### 🛰️ Platforms & Tooling
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://github.com/firebase)
+[![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square)](https://github.com/grpc/grpc)
+[![ReactiveX](https://img.shields.io/badge/ReactiveX-B7178C?style=flat-square)](https://github.com/ReactiveX)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://github.com/vercel/next.js)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://github.com/supabase/supabase)
 
 ---
 
-## 💼 Professional Journey
+## 🚀 Mission Log
 
-### 🏢 AutoX Co., Ltd.
-**Software Developer** · `2026 ~ now`
+### ⚡ Active Engagements
 
-### 🏢 Siamese Codes
-**Full-Cycle Developer** · `2026 ~ now`
+#### 🏢 AutoX Co., Ltd.
+**Software Developer** · `2026 ~ Present`
 
-### 🚀 [P'nB Solutions Co., Ltd.](https://pnb.solutions)
-**Co-Founder** · `2025 ~ now`
+---
+
+#### 🏢 Siamese Codes
+**Full-Cycle Developer** · `2026 ~ Present`
+
+---
+
+#### 🏢 [P'nB Solutions Co., Ltd.](https://pnb.solutions)
+**Co-Founder** · `2025 ~ Present`
 
 `Golang` · `Flutter` · `Claude Agent SDK`
 
 ---
 
-### ⛓️ [Bitkub Blockchain Technology Co., Ltd](https://www.bitkubblockchain.com)
+### 🌟 Recent Milestones
+
+#### 🏢 [Bitkub Blockchain Technology Co., Ltd](https://www.bitkubblockchain.com)
 **Software Developer** · `2025 ~ 2026`
 
-> 🌟 **Highlight:** Designed and shipped KUB Wallet 3.0, a non-custodial crypto wallet on Bitkub Chain — owned UX/UI redesign, secure on-device key handling, and on-chain integration through production release on iOS and Android.
+> 🌟 **Signature Impact:** Designed and shipped KUB Wallet 3.0, a non-custodial crypto wallet on Bitkub Chain — owned UX/UI redesign, secure on-device key handling, and on-chain integration through production release on iOS and Android.
 
 `Flutter` · `Dart` · `Bitkub Chain (KUB)` · `Smart Contract Integration`
 
 ---
 
-### 🚗 [Tri Petch IT Solutions Co., Ltd.](https://www.tripetchgroup.com/en/tripetchitsolutions)
+#### 🏢 [Tri Petch IT Solutions Co., Ltd.](https://www.tripetchgroup.com/en/tripetchitsolutions)
 **Software Developer** · `2023 ~ 2025`
 
-> 🌟 **Highlight:** Implemented and maintained the my-ISUZU application.
+> 🌟 **Signature Impact:** Implemented and maintained the my-ISUZU application.
 
 `Flutter with Riverpod` · `Kotlin for Native Android` · `Swift for Native iOS` · `CI/CD with Bitrise`
 
 ---
 
-### 🦆 [Duckgroup Co., Ltd.](https://www.duckgroup.co)
+#### 🏢 [Duckgroup Co., Ltd.](https://www.duckgroup.co)
 **Freelance ~ System Developer** · `2022 ~ 2025`
 
 `Golang` · `PostgreSQL` · `Redis` · `AWS Services`
 
 ---
 
-### 🎲 [Kayena Marketing Simulations](https://kayena-simulations.io)
+#### 🏢 [Kayena Marketing Simulations](https://kayena-simulations.io)
 **Full Stack Developer** · `2022 ~ 2023`
 
-> 🌟 **Highlight:** Architected and built the Phorjai, Bimini, and Painai applications.
+> 🌟 **Signature Impact:** Architected and built the Phorjai, Bimini, and Painai applications.
 
 `Flutter (2.X)` · `Kotlin for Native Android` · `Swift for Native iOS`
 
 ---
 
-### 🔌 WEDO
+#### 🏢 WEDO
 **Technology Developer** · `2022 ~ 2022`
 
-> 🌟 **Highlight:** Connected device sensors to the server over MQTT and managed device state with Device Shadow.
+> 🌟 **Signature Impact:** Connected device sensors to the server over MQTT and managed device state with Device Shadow.
 
 `AWS IoT Core` · `MQTT` · `Device Shadow`
 
 ---
 
-### 🚀 [T-DEV Co., Ltd.](https://t-dev.co)
+#### 🏢 [T-DEV Co., Ltd.](https://t-dev.co)
 **Full Stack Engineer** · `2019 ~ 2022`
 
-> 🌟 **Highlight:** Founder of T-DEV. Architected the Otteri platform, the LC franchisee platform, an internal payment gateway, and IoT services.
+> 🌟 **Signature Impact:** Founder of T-DEV. Architected the Otteri platform, the LC franchisee platform, an internal payment gateway, and IoT services.
 
 `Flutter (1.x)` · `Golang (Echo, Gofiber)` · `Python (Django)` · `Nuxt.js` · `Angular` · `MQTT with VerneMQ` · `gRPC` · `PostgreSQL` · `Redis` · `AsyncQ` · `Kubernetes (Kubesphere)` · `Digital Ocean`
 
 ---
 
-### 🎨 [Bighead Creative Co., Ltd.](https://bighead-creative.com)
+### 📜 Foundation Years
+
+#### 🏢 [Bighead Creative Co., Ltd.](https://bighead-creative.com)
 **Mobile Developer** · `2016 ~ 2018`
 
-> 🌟 **Highlight:** Built MTL Smile Service, Toyota T-Mex & Privilege, and Meetang.
+> 🌟 **Signature Impact:** Built MTL Smile Service, Toyota T-Mex & Privilege, and Meetang.
 
 `Java for Android` · `Swift for iOS` · `Xamarin` · `.NET Framework` · `DNN Framework` · `AngularJS (1.x)` · `MySQL`
 
 ---
 
-### 🏠 [Pinperty Co., Ltd.](https://pinperty.com)
+#### 🏢 [Pinperty Co., Ltd.](https://pinperty.com)
 **System Engineer** · `2015 ~ 2016`
 
-> 🌟 **Highlight:** Built a proprietary map-based real estate search system — full-text search, big-data storage, and realtime processing.
+> 🌟 **Signature Impact:** Built a proprietary map-based real estate search system — full-text search, big-data storage, and realtime processing.
 
 `MariaDB (Flexview)` · `MongoDB` · `SphinxSearch` · `Python (Django)` · `Crossbar.io (WebSocket)` · `Swift for iOS` · `Digital Ocean`
 
 ---
 
-### 🌐 [United Information Highway Co., Ltd.](http://uih.co.th)
+#### 🏢 [United Information Highway Co., Ltd.](http://uih.co.th)
 **.NET Developer** · `2014 ~ 2015`
 
 `ASP.NET` · `SQL Server` · `Java for Android` · `Google Maps API`
 
 ---
 
-### 💻 [Nysiis Solutions Co., Ltd.](http://nysiissolutions.com)
+#### 🏢 [Nysiis Solutions Co., Ltd.](http://nysiissolutions.com)
 **.NET Developer** · `2012 ~ 2014`
 
 `.NET Framework` · `SQL Server`
 
 ---
 
-## 📦 Featured Projects
+## 💎 Digital Vault
 
-| Project | Description |
-|:--------|:------------|
-| [**city-blue**](https://github.com/b2nkuu/city-blue) | Blue-tinted tmux theme |
-| [**spirit**](https://github.com/b2nkuu/spirit) | Japanese-philosophy mindsets & skills for software development (Ikigai, Kaizen, Shokunin, Wabi-Sabi, Gaman, Kanso) |
-| [**solo**](https://github.com/b2nkuu/solo) | Claude Code plugin — solopreneur task manager backed by GitHub Issues |
+Supporting open-source and decentralized collaboration.
 
----
-
-## 🎓 Education & Certifications
-
-**Dhurakij Pundit University (DPU)**
-Bachelor's degree, Computer Engineering · `2008 ~ 2012`
-
-📜 **Certifications**
-- SQL Certificate — Basic
-- Problem Solving Certificate — Basic
-
----
-
-## 🔗 Digital Wallets
-
-| Network | Address |
-|:--------|:--------|
+| Asset | Address |
+|:------|:--------|
 | **Bitcoin (Taproot)** | `bc1pe4fsv9gx02v4ux390p2sdh2nse3jgpaxz59q7xllwpj8jev9rzysyu52hd` |
 | **EVM** | `0xF7DFD0f0F28f21DCB9CBC3e1ade5535A9F16da75` |
 | **TON Coin (W5)** | `UQAqEzHJm_w8hk_4iG7J2cCOIV5Ij74BIsvf-F3dC08yAB8p` |
@@ -189,18 +175,36 @@ Bachelor's degree, Computer Engineering · `2008 ~ 2012`
 
 ---
 
-<div align="center">
+## 🚧 Crafted Artifacts
 
-### 🤝 Let's Connect
-
-[![GitHub](https://img.shields.io/badge/Github-666699?style=for-the-badge&logo=github&logoColor=white)](https://github.com/b2nkuu)
-[![Email](https://img.shields.io/badge/Email-643b9f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ban.kuu@yahoo.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/b2nkuu)
-
-*Open to collaborations, R&D ventures, and bold ideas.*
-
-</div>
+| Project | Description | Repository |
+|:--------|:------------|:-----------|
+| **city-blue** | Blue-tinted tmux theme | [🔗 github.com/b2nkuu/city-blue](https://github.com/b2nkuu/city-blue) |
+| **spirit** | Japanese-philosophy mindsets & skills for software development (Ikigai, Kaizen, Shokunin, Wabi-Sabi, Gaman, Kanso) | [🔗 github.com/b2nkuu/spirit](https://github.com/b2nkuu/spirit) |
+| **solo** | Claude Code plugin — solopreneur task manager backed by GitHub Issues | [🔗 github.com/b2nkuu/solo](https://github.com/b2nkuu/solo) |
 
 ---
 
-*Generated by kimi-k2.6 at 2026-12-13.*
+## 🎓 Knowledge Foundations
+
+**Dhurakij Pundit University (DPU)** · Bachelor's degree, Computer Engineering · `2008 ~ 2012`
+
+### 📜 Certifications
+- 🥇 SQL Certificate — Basic
+- 🥇 Problem Solving Certificate — Basic
+
+---
+
+## 🤝 Let's Build Tomorrow
+
+Whether it's Flutter magic, Go backend architecture, or Web3 ventures — I'm always open to collaborating on things that matter.
+
+<p align="center">
+  <a href="https://github.com/b2nkuu"><img src="https://img.shields.io/badge/GitHub-666699?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="mailto:ban.kuu@yahoo.com"><img src="https://img.shields.io/badge/Email-643b9f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/b2nkuu"><img src="https://img.shields.io/badge/LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
+
+---
+
+*Generated by kimi-k2.6 at 2026-12-14.*
